@@ -1,0 +1,6 @@
+name = "Cloudflare"
+description = "Cloudflare's official remote MCP server — manage Workers, storage, DNS, and edge infrastructure."
+
+[transport]
+kind = "http"
+url = "https://mcp.cloudflare.com/mcp"
