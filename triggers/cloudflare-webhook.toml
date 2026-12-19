@@ -1,0 +1,11 @@
+kind = "webhook"
+runtime = "ts"
+description = "Receives Cloudflare Notifications webhook deliveries, verifies cf-webhook-auth in constant time, emits cloudflare.<alert_type> ADI events, and optionally launches an agent."
+enabled = false
+code_file = "cloudflare-webhook.ts"
+
+[extra]
+webhook_secret_env = "CLOUDFLARE_WEBHOOK_SECRET"
+agent = ""
+events = "*"
+emit_events = "true"
